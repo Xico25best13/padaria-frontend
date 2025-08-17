@@ -1,0 +1,10 @@
+nohup: ignoring input
+
+> padaria-frontend@0.0.0 dev
+> vite
+
+
+  VITE v6.3.5  ready in 449 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
